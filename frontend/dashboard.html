@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>GymManager | Dashboard</title>
+
+    <link rel="stylesheet" href="css/dashboard.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+</head>
+
+<body>
+
+    <!-- SIDEBAR -->
+
+    <aside class="sidebar">
+
+        <div class="logo">
+
+            <img src="img/gymlogo.png.jpg" alt="Logo">
+
+            <h2>Bienvenido</h2>
+
+        </div>
+
+        <nav>
+
+            <ul>
+
+                <li class="active">
+                    <a href="dashboard.html">
+                        <i class="fa-solid fa-house"></i>
+                        Dashboard
+                    </a>
+                </li>
+
+                <li>
+                    <a href="socios.html">
+                        <i class="fa-solid fa-users"></i>
+                        Socios
+                    </a>
+                </li>
+
+                <li>
+                    <a href="profesores.html">
+                        <i class="fa-solid fa-user-tie"></i>
+                        Profesores
+                    </a>
+                </li>
+
+                <li>
+                    <a href="rutinas.html">
+                        <i class="fa-solid fa-dumbbell"></i>
+                        Rutinas
+                    </a>
+                </li>
+
+                <li>
+                    <a href="pagos.html">
+                        <i class="fa-solid fa-credit-card"></i>
+                        Pagos
+                    </a>
+                </li>
+
+                <li>
+                    <a href="asistencias.html">
+                        <i class="fa-solid fa-calendar-check"></i>
+                        Asistencias
+                    </a>
+                </li>
+
+                <li>
+                    <a href="clases.html">
+                        <i class="fa-solid fa-store"></i>
+                        Clases
+                    </a>
+                </li>
+
+                <li>
+                    <a href="configuracion.html">
+                        <i class="fa-solid fa-gear"></i>
+                        Configuración
+                    </a>
+                </li>
+
+            </ul>
+
+        </nav>
+        <div class="sidebar-bottom">
+
+        <button class="logout" id="logout">
+            <ul>
+                <li>
+                 <a href="login.html">
+                <i class="fa-solid fa-door-open"></i>
+                <span>Cerrar sesión</span>
+            </a>
+            </li>
+            </ul>
+
+        </button>
+
+    </div>
+
+    </aside>
+
+    <!-- CONTENIDO -->
+
+    <main class="main">
+
+        <!-- NAVBAR -->
+
+        <header class="topbar">
+
+            <div class="search">
+
+                <i class="fa-solid fa-magnifying-glass"></i>
+
+                <input
+                    type="text"
+                    placeholder="Buscar...">
+
+            </div>
+
+            <div class="topbar-right">
+
+                <button class="notification">
+
+                    <i class="fa-solid fa-bell"></i>
+
+                </button>
+
+                <div class="user">
+
+                    <img src="img/user.png" alt="Usuario">
+
+                    <div>
+
+                        <h4 id="nombreUsuario">
+                            Administrador
+                        </h4>
+
+                        <span>
+                            Administrador
+                        </span>
+
+                    </div>
+
+                </div>
+
+                <button id="logout">
+
+                    <i class="fa-solid fa-right-from-bracket"></i>
+
+                </button>
+
+            </div>
+
+        </header>
+
+        <!-- TÍTULO -->
+
+        <section class="welcome">
+
+            <h1>
+                Bienvenido al Sistema
+            </h1>
+
+            <p>
+                Panel principal de administración del gimnasio.
+            </p>
+
+        </section>
+
+        <!-- TARJETAS -->
+
+        <section class="cards">
+
+            <div class="card">
+
+                <i class="fa-solid fa-users"></i>
+
+                <h2>352</h2>
+
+                <p>Socios Activos</p>
+
+            </div>
+
+            <div class="card">
+
+                <i class="fa-solid fa-user-tie"></i>
+
+                <h2>12</h2>
+
+                <p>Profesores</p>
+
+            </div>
+
+            <div class="card">
+
+                <i class="fa-solid fa-dollar-sign"></i>
+
+                <h2>$2.350.000</h2>
+
+                <p>Ingresos del Mes</p>
+
+            </div>
+
+            <div class="card">
+
+                <i class="fa-solid fa-calendar-check"></i>
+
+                <h2>198</h2>
+
+                <p>Asistencias Hoy</p>
+
+            </div>
+
+        </section>
+
+        <!-- GRÁFICOS -->
+
+        <section class="charts">
+
+            <div class="chart">
+
+                <h3>
+                    Ingresos
+                </h3>
+
+                <canvas id="incomeChart"></canvas>
+
+            </div>
+
+            <div class="chart">
+
+                <h3>
+                    Clientes
+                </h3>
+
+                <canvas id="membersChart"></canvas>
+
+            </div>
+
+        </section>
+
+        <!-- TABLA -->
+
+        <section class="table-container">
+
+            <h2>
+                Actividad General
+            </h2>
+
+            <table>
+
+                <thead>
+
+                    <tr>
+
+                        <th>Socio</th>
+
+                        <th>Actividad</th>
+
+                        <th>Fecha</th>
+
+                        <th>Estado</th>
+
+                    </tr>
+
+                </thead>
+
+                <tbody>
+
+                    <tr>
+
+                        <td>Juan Pérez</td>
+
+                        <td>Pago Mensual</td>
+
+                        <td>28/07/2026</td>
+
+                        <td>
+                            ✔ Completado
+                        </td>
+
+                    </tr>
+
+                    <tr>
+
+                        <td>María Gómez</td>
+
+                        <td>Ingreso</td>
+
+                        <td>28/07/2026</td>
+
+                        <td>
+                            ✔ Registrado
+                        </td>
+
+                    </tr>
+
+                    <tr>
+
+                        <td>Carlos Ruiz</td>
+
+                        <td>Nueva Rutina</td>
+
+                        <td>27/07/2026</td>
+
+                        <td>
+                            ✔ Finalizado
+                        </td>
+
+                    </tr>
+
+                </tbody>
+
+            </table>
+
+        </section>
+
+    </main>
+
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+    <script src="js/dashboard.js"></script>
+
+</body>
+
+</html>

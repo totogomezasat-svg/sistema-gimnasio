@@ -1,0 +1,1939 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>GymManager | Rutinas</title>
+
+    <link rel="stylesheet" href="css/rutinas.css">
+
+    <link rel="preconnect"
+          href="https://fonts.googleapis.com">
+
+    <link rel="preconnect"
+          href="https://fonts.gstatic.com"
+          crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+          rel="stylesheet">
+
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+</head>
+
+<body>
+
+<!-- ==========================================
+                    SIDEBAR
+========================================== -->
+
+<aside class="sidebar">
+
+    <div class="logo">
+
+        <img src="img/gymlogo.png.jpg"
+             alt="Logo GymManager">
+
+        <h2>GymManager</h2>
+
+    </div>
+
+    <nav>
+
+        <ul>
+
+            <li>
+
+                <a href="dashboard.html">
+
+                    <i class="fa-solid fa-house"></i>
+
+                    <span>Dashboard</span>
+
+                </a>
+
+            </li>
+
+            <li>
+
+                <a href="socios.html">
+
+                    <i class="fa-solid fa-users"></i>
+
+                    <span>Socios</span>
+
+                </a>
+
+            </li>
+
+            <li>
+
+                <a href="profesores.html">
+
+                    <i class="fa-solid fa-user-tie"></i>
+
+                    <span>Profesores</span>
+
+                </a>
+
+            </li>
+
+            <li class="active">
+
+                <a href="#">
+
+                    <i class="fa-solid fa-dumbbell"></i>
+
+                    <span>Rutinas</span>
+
+                </a>
+
+            </li>
+
+            <li>
+
+                <a href="pagos.html">
+
+                    <i class="fa-solid fa-credit-card"></i>
+
+                    <span>Pagos</span>
+
+                </a>
+
+            </li>
+
+            <li>
+
+                <a href="asistencias.html">
+
+                    <i class="fa-solid fa-calendar-check"></i>
+
+                    <span>Asistencias</span>
+
+                </a>
+
+            </li>
+
+            <li>
+
+                <a href="configuracion.html">
+
+                    <i class="fa-solid fa-gear"></i>
+
+                    <span>Configuración</span>
+
+                </a>
+
+            </li>
+
+        </ul>
+
+    </nav>
+
+    <!-- CERRAR SESIÓN -->
+
+    <div class="sidebar-bottom">
+
+        <button class="logout" id="logout">
+
+            <i class="fa-solid fa-door-open"></i>
+
+            <span>Cerrar sesión</span>
+
+        </button>
+
+    </div>
+
+</aside>
+
+
+<!-- ==========================================
+                    CONTENIDO
+========================================== -->
+
+<main class="main">
+
+
+    <!-- ======================================
+                    TOPBAR
+    ====================================== -->
+
+    <header class="topbar">
+
+        <div class="page-title">
+
+            <h1>
+
+                Gestión de Rutinas
+
+            </h1>
+
+            <p>
+
+                Cree, administre y asigne rutinas de entrenamiento.
+
+            </p>
+
+        </div>
+
+
+        <button class="nuevo" id="nuevoRutina">
+
+            <i class="fa-solid fa-plus"></i>
+
+            Nueva Rutina
+
+        </button>
+
+    </header>
+
+
+    <!-- ======================================
+                    BUSCADOR
+    ====================================== -->
+
+    <section class="search-section">
+
+        <div class="search-box">
+
+            <i class="fa-solid fa-magnifying-glass"></i>
+
+            <input
+                type="text"
+                id="buscarRutina"
+                placeholder="Buscar rutina por nombre, profesor u objetivo...">
+
+        </div>
+
+
+        <div class="filters">
+
+
+            <!-- FILTRO OBJETIVO -->
+
+            <select id="filtroObjetivo">
+
+                <option value="todos">
+
+                    Todos los objetivos
+
+                </option>
+
+                <option value="hipertrofia">
+
+                    Hipertrofia
+
+                </option>
+
+                <option value="fuerza">
+
+                    Fuerza
+
+                </option>
+
+                <option value="perdida">
+
+                    Pérdida de peso
+
+                </option>
+
+                <option value="resistencia">
+
+                    Resistencia
+
+                </option>
+
+                <option value="funcional">
+
+                    Funcional
+
+                </option>
+
+            </select>
+
+
+            <!-- FILTRO NIVEL -->
+
+            <select id="filtroNivel">
+
+                <option value="todos">
+
+                    Todos los niveles
+
+                </option>
+
+                <option value="principiante">
+
+                    Principiante
+
+                </option>
+
+                <option value="intermedio">
+
+                    Intermedio
+
+                </option>
+
+                <option value="avanzado">
+
+                    Avanzado
+
+                </option>
+
+            </select>
+
+
+            <!-- FILTRO ESTADO -->
+
+            <select id="filtroEstado">
+
+                <option value="todos">
+
+                    Todos los estados
+
+                </option>
+
+                <option value="activa">
+
+                    Activa
+
+                </option>
+
+                <option value="inactiva">
+
+                    Inactiva
+
+                </option>
+
+            </select>
+
+        </div>
+
+    </section>
+
+
+    <!-- ======================================
+                    RESUMEN
+    ====================================== -->
+
+    <section class="resume">
+
+
+        <!-- TOTAL RUTINAS -->
+
+        <div class="resume-card">
+
+            <div class="resume-icon">
+
+                <i class="fa-solid fa-dumbbell"></i>
+
+            </div>
+
+            <div>
+
+                <h2>36</h2>
+
+                <span>Rutinas creadas</span>
+
+            </div>
+
+        </div>
+
+
+        <!-- RUTINAS ACTIVAS -->
+
+        <div class="resume-card">
+
+            <div class="resume-icon active-icon">
+
+                <i class="fa-solid fa-circle-check"></i>
+
+            </div>
+
+            <div>
+
+                <h2>31</h2>
+
+                <span>Rutinas activas</span>
+
+            </div>
+
+        </div>
+
+
+        <!-- SOCIOS CON RUTINA -->
+
+        <div class="resume-card">
+
+            <div class="resume-icon users-icon">
+
+                <i class="fa-solid fa-users"></i>
+
+            </div>
+
+            <div>
+
+                <h2>247</h2>
+
+                <span>Socios con rutina</span>
+
+            </div>
+
+        </div>
+
+
+        <!-- PROFESORES -->
+
+        <div class="resume-card">
+
+            <div class="resume-icon teacher-icon">
+
+                <i class="fa-solid fa-user-tie"></i>
+
+            </div>
+
+            <div>
+
+                <h2>14</h2>
+
+                <span>Profesores creadores</span>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ======================================
+             ENCABEZADO DE RUTINAS
+    ====================================== -->
+
+    <section class="section-header">
+
+        <div>
+
+            <h2>
+
+                Rutinas de entrenamiento
+
+            </h2>
+
+            <p>
+
+                Administrá las rutinas disponibles en el gimnasio.
+
+            </p>
+
+        </div>
+
+
+        <div class="view-options">
+
+            <button class="view-option active"
+                    id="gridView"
+                    title="Vista de tarjetas">
+
+                <i class="fa-solid fa-grip"></i>
+
+            </button>
+
+            <button class="view-option"
+                    id="listView"
+                    title="Vista de lista">
+
+                <i class="fa-solid fa-list"></i>
+
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- ======================================
+       LAS TARJETAS SE AGREGAN EN PARTE 2
+    ====================================== -->
+
+    <section class="routines" id="routinesContainer">
+
+            <!-- ======================================
+                RUTINA 1
+    ====================================== -->
+
+    <article class="routine-card"
+             data-objetivo="hipertrofia"
+             data-nivel="intermedio"
+             data-estado="activa">
+
+        <div class="routine-header">
+
+            <div class="routine-icon">
+
+                <i class="fa-solid fa-dumbbell"></i>
+
+            </div>
+
+            <span class="status active">
+
+                Activa
+
+            </span>
+
+        </div>
+
+
+        <div class="routine-content">
+
+            <h3>
+
+                Hipertrofia Superior
+
+            </h3>
+
+            <p class="routine-description">
+
+                Rutina enfocada en el desarrollo de masa muscular
+                de la parte superior del cuerpo.
+
+            </p>
+
+
+            <div class="routine-info">
+
+                <div>
+
+                    <i class="fa-solid fa-user-tie"></i>
+
+                    <span>
+
+                        Carlos Gómez
+
+                    </span>
+
+                </div>
+
+                <div>
+
+                    <i class="fa-solid fa-bullseye"></i>
+
+                    <span>
+
+                        Hipertrofia
+
+                    </span>
+
+                </div>
+
+                <div>
+
+                    <i class="fa-solid fa-chart-simple"></i>
+
+                    <span>
+
+                        Intermedio
+
+                    </span>
+
+                </div>
+
+                <div>
+
+                    <i class="fa-regular fa-clock"></i>
+
+                    <span>
+
+                        60 minutos
+
+                    </span>
+
+                </div>
+
+            </div>
+
+
+            <div class="routine-stats">
+
+                <div>
+
+                    <strong>8</strong>
+
+                    <span>Ejercicios</span>
+
+                </div>
+
+                <div>
+
+                    <strong>24</strong>
+
+                    <span>Socios</span>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <div class="routine-actions">
+
+            <button class="view-routine"
+                    title="Ver rutina">
+
+                <i class="fa-solid fa-eye"></i>
+
+                Ver
+
+            </button>
+
+            <button class="edit-routine"
+                    title="Editar rutina">
+
+                <i class="fa-solid fa-pen"></i>
+
+                Editar
+
+            </button>
+
+            <button class="delete-routine"
+                    title="Eliminar rutina">
+
+                <i class="fa-solid fa-trash"></i>
+
+            </button>
+
+        </div>
+
+    </article>
+
+
+    <!-- ======================================
+                RUTINA 2
+    ====================================== -->
+
+    <article class="routine-card"
+             data-objetivo="fuerza"
+             data-nivel="avanzado"
+             data-estado="activa">
+
+        <div class="routine-header">
+
+            <div class="routine-icon strength">
+
+                <i class="fa-solid fa-bolt"></i>
+
+            </div>
+
+            <span class="status active">
+
+                Activa
+
+            </span>
+
+        </div>
+
+
+        <div class="routine-content">
+
+            <h3>
+
+                Fuerza Máxima
+
+            </h3>
+
+            <p class="routine-description">
+
+                Programa orientado al aumento de fuerza y
+                rendimiento en ejercicios básicos.
+
+            </p>
+
+
+            <div class="routine-info">
+
+                <div>
+
+                    <i class="fa-solid fa-user-tie"></i>
+
+                    <span>
+
+                        Lucas Martínez
+
+                    </span>
+
+                </div>
+
+                <div>
+
+                    <i class="fa-solid fa-bullseye"></i>
+
+                    <span>
+
+                        Fuerza
+
+                    </span>
+
+                </div>
+
+                <div>
+
+                    <i class="fa-solid fa-chart-simple"></i>
+
+                    <span>
+
+                        Avanzado
+
+                    </span>
+
+                </div>
+
+                <div>
+
+                    <i class="fa-regular fa-clock"></i>
+
+                    <span>
+
+                        90 minutos
+
+                    </span>
+
+                </div>
+
+            </div>
+
+
+            <div class="routine-stats">
+
+                <div>
+
+                    <strong>6</strong>
+
+                    <span>Ejercicios</span>
+
+                </div>
+
+                <div>
+
+                    <strong>17</strong>
+
+                    <span>Socios</span>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <div class="routine-actions">
+
+            <button class="view-routine"
+                    title="Ver rutina">
+
+                <i class="fa-solid fa-eye"></i>
+
+                Ver
+
+            </button>
+
+            <button class="edit-routine"
+                    title="Editar rutina">
+
+                <i class="fa-solid fa-pen"></i>
+
+                Editar
+
+            </button>
+
+            <button class="delete-routine"
+                    title="Eliminar rutina">
+
+                <i class="fa-solid fa-trash"></i>
+
+            </button>
+
+        </div>
+
+    </article>
+
+
+    <!-- ======================================
+                RUTINA 3
+    ====================================== -->
+
+    <article class="routine-card"
+             data-objetivo="perdida"
+             data-nivel="principiante"
+             data-estado="activa">
+
+        <div class="routine-header">
+
+            <div class="routine-icon weight-loss">
+
+                <i class="fa-solid fa-fire"></i>
+
+            </div>
+
+            <span class="status active">
+
+                Activa
+
+            </span>
+
+        </div>
+
+
+        <div class="routine-content">
+
+            <h3>
+
+                Quema de Grasa Inicial
+
+            </h3>
+
+            <p class="routine-description">
+
+                Rutina para personas que comienzan a entrenar
+                y buscan mejorar su condición física.
+
+            </p>
+
+
+            <div class="routine-info">
+
+                <div>
+
+                    <i class="fa-solid fa-user-tie"></i>
+
+                    <span>
+
+                        María Fernández
+
+                    </span>
+
+                </div>
+
+                <div>
+
+                    <i class="fa-solid fa-bullseye"></i>
+
+                    <span>
+
+                        Pérdida de peso
+
+                    </span>
+
+                </div>
+
+                <div>
+
+                    <i class="fa-solid fa-chart-simple"></i>
+
+                    <span>
+
+                        Principiante
+
+                    </span>
+
+                </div>
+
+                <div>
+
+                    <i class="fa-regular fa-clock"></i>
+
+                    <span>
+
+                        45 minutos
+
+                    </span>
+
+                </div>
+
+            </div>
+
+
+            <div class="routine-stats">
+
+                <div>
+
+                    <strong>7</strong>
+
+                    <span>Ejercicios</span>
+
+                </div>
+
+                <div>
+
+                    <strong>31</strong>
+
+                    <span>Socios</span>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <div class="routine-actions">
+
+            <button class="view-routine"
+                    title="Ver rutina">
+
+                <i class="fa-solid fa-eye"></i>
+
+                Ver
+
+            </button>
+
+            <button class="edit-routine"
+                    title="Editar rutina">
+
+                <i class="fa-solid fa-pen"></i>
+
+                Editar
+
+            </button>
+
+            <button class="delete-routine"
+                    title="Eliminar rutina">
+
+                <i class="fa-solid fa-trash"></i>
+
+            </button>
+
+        </div>
+
+    </article>
+
+
+    <!-- ======================================
+                RUTINA 4
+    ====================================== -->
+
+    <article class="routine-card"
+             data-objetivo="funcional"
+             data-nivel="intermedio"
+             data-estado="activa">
+
+        <div class="routine-header">
+
+            <div class="routine-icon functional">
+
+                <i class="fa-solid fa-person-running"></i>
+
+            </div>
+
+            <span class="status active">
+
+                Activa
+
+            </span>
+
+        </div>
+
+
+        <div class="routine-content">
+
+            <h3>
+
+                Funcional Full Body
+
+            </h3>
+
+            <p class="routine-description">
+
+                Entrenamiento de cuerpo completo utilizando
+                movimientos funcionales y circuitos.
+
+            </p>
+
+
+            <div class="routine-info">
+
+                <div>
+
+                    <i class="fa-solid fa-user-tie"></i>
+
+                    <span>
+
+                        María Fernández
+
+                    </span>
+
+                </div>
+
+                <div>
+
+                    <i class="fa-solid fa-bullseye"></i>
+
+                    <span>
+
+                        Funcional
+
+                    </span>
+
+                </div>
+
+                <div>
+
+                    <i class="fa-solid fa-chart-simple"></i>
+
+                    <span>
+
+                        Intermedio
+
+                    </span>
+
+                </div>
+
+                <div>
+
+                    <i class="fa-regular fa-clock"></i>
+
+                    <span>
+
+                        55 minutos
+
+                    </span>
+
+                </div>
+
+            </div>
+
+
+            <div class="routine-stats">
+
+                <div>
+
+                    <strong>10</strong>
+
+                    <span>Ejercicios</span>
+
+                </div>
+
+                <div>
+
+                    <strong>28</strong>
+
+                    <span>Socios</span>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <div class="routine-actions">
+
+            <button class="view-routine"
+                    title="Ver rutina">
+
+                <i class="fa-solid fa-eye"></i>
+
+                Ver
+
+            </button>
+
+            <button class="edit-routine"
+                    title="Editar rutina">
+
+                <i class="fa-solid fa-pen"></i>
+
+                Editar
+
+            </button>
+
+            <button class="delete-routine"
+                    title="Eliminar rutina">
+
+                <i class="fa-solid fa-trash"></i>
+
+            </button>
+
+        </div>
+
+    </article>
+
+
+    <!-- ======================================
+                RUTINA 5
+    ====================================== -->
+
+    <article class="routine-card"
+             data-objetivo="resistencia"
+             data-nivel="intermedio"
+             data-estado="activa">
+
+        <div class="routine-header">
+
+            <div class="routine-icon endurance">
+
+                <i class="fa-solid fa-heart-pulse"></i>
+
+            </div>
+
+            <span class="status active">
+
+                Activa
+
+            </span>
+
+        </div>
+
+
+        <div class="routine-content">
+
+            <h3>
+
+                Resistencia Cardiovascular
+
+            </h3>
+
+            <p class="routine-description">
+
+                Programa destinado a mejorar la resistencia
+                cardiovascular y la capacidad aeróbica.
+
+            </p>
+
+
+            <div class="routine-info">
+
+                <div>
+
+                    <i class="fa-solid fa-user-tie"></i>
+
+                    <span>
+
+                        Sofía Ramírez
+
+                    </span>
+
+                </div>
+
+                <div>
+
+                    <i class="fa-solid fa-bullseye"></i>
+
+                    <span>
+
+                        Resistencia
+
+                    </span>
+
+                </div>
+
+                <div>
+
+                    <i class="fa-solid fa-chart-simple"></i>
+
+                    <span>
+
+                        Intermedio
+
+                    </span>
+
+                </div>
+
+                <div>
+
+                    <i class="fa-regular fa-clock"></i>
+
+                    <span>
+
+                        50 minutos
+
+                    </span>
+
+                </div>
+
+            </div>
+
+
+            <div class="routine-stats">
+
+                <div>
+
+                    <strong>9</strong>
+
+                    <span>Ejercicios</span>
+
+                </div>
+
+                <div>
+
+                    <strong>19</strong>
+
+                    <span>Socios</span>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <div class="routine-actions">
+
+            <button class="view-routine"
+                    title="Ver rutina">
+
+                <i class="fa-solid fa-eye"></i>
+
+                Ver
+
+            </button>
+
+            <button class="edit-routine"
+                    title="Editar rutina">
+
+                <i class="fa-solid fa-pen"></i>
+
+                Editar
+
+            </button>
+
+            <button class="delete-routine"
+                    title="Eliminar rutina">
+
+                <i class="fa-solid fa-trash"></i>
+
+            </button>
+
+        </div>
+
+    </article>
+
+
+    <!-- ======================================
+                RUTINA 6
+    ====================================== -->
+
+    <article class="routine-card"
+             data-objetivo="hipertrofia"
+             data-nivel="avanzado"
+             data-estado="inactiva">
+
+        <div class="routine-header">
+
+            <div class="routine-icon hypertrophy">
+
+                <i class="fa-solid fa-weight-hanging"></i>
+
+            </div>
+
+            <span class="status inactive">
+
+                Inactiva
+
+            </span>
+
+        </div>
+
+
+        <div class="routine-content">
+
+            <h3>
+
+                Hipertrofia Avanzada
+
+            </h3>
+
+            <p class="routine-description">
+
+                Rutina avanzada dividida por grupos musculares
+                para usuarios con experiencia.
+
+            </p>
+
+
+            <div class="routine-info">
+
+                <div>
+
+                    <i class="fa-solid fa-user-tie"></i>
+
+                    <span>
+
+                        Carlos Gómez
+
+                    </span>
+
+                </div>
+
+                <div>
+
+                    <i class="fa-solid fa-bullseye"></i>
+
+                    <span>
+
+                        Hipertrofia
+
+                    </span>
+
+                </div>
+
+                <div>
+
+                    <i class="fa-solid fa-chart-simple"></i>
+
+                    <span>
+
+                        Avanzado
+
+                    </span>
+
+                </div>
+
+                <div>
+
+                    <i class="fa-regular fa-clock"></i>
+
+                    <span>
+
+                        75 minutos
+
+                    </span>
+
+                </div>
+
+            </div>
+
+
+            <div class="routine-stats">
+
+                <div>
+
+                    <strong>12</strong>
+
+                    <span>Ejercicios</span>
+
+                </div>
+
+                <div>
+
+                    <strong>0</strong>
+
+                    <span>Socios</span>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <div class="routine-actions">
+
+            <button class="view-routine"
+                    title="Ver rutina">
+
+                <i class="fa-solid fa-eye"></i>
+
+                Ver
+
+            </button>
+
+            <button class="edit-routine"
+                    title="Editar rutina">
+
+                <i class="fa-solid fa-pen"></i>
+
+                Editar
+
+            </button>
+
+            <button class="delete-routine"
+                    title="Eliminar rutina">
+
+                <i class="fa-solid fa-trash"></i>
+
+            </button>
+
+        </div>
+
+    </article>
+        <!-- ======================================
+                FIN DE RUTINAS
+    ====================================== -->
+
+    </section> <!-- hasta aqui las rutinas, el resto es paginacion y modales -->
+
+
+    <!-- ======================================
+                    PAGINACIÓN
+    ====================================== -->
+
+    <section class="pagination">
+
+        <button class="pagination-btn prev" title="Anterior">
+
+            <i class="fa-solid fa-chevron-left"></i>
+
+        </button>
+
+        <button class="pagination-btn active">
+
+            1
+
+        </button>
+
+        <button class="pagination-btn">
+
+            2
+
+        </button>
+
+        <button class="pagination-btn">
+
+            3
+
+        </button>
+
+        <button class="pagination-btn">
+
+            4
+
+        </button>
+
+        <button class="pagination-btn next" title="Siguiente">
+
+            <i class="fa-solid fa-chevron-right"></i>
+
+        </button>
+
+    </section>
+
+
+    <!-- ======================================
+                MODAL VER RUTINA
+    ====================================== -->
+
+    <div class="modal" id="viewRoutineModal">
+
+        <div class="modal-content routine-modal">
+
+            <button class="modal-close" id="closeViewRoutine">
+
+                <i class="fa-solid fa-xmark"></i>
+
+            </button>
+
+
+            <div class="modal-header">
+
+                <div class="modal-routine-icon">
+
+                    <i class="fa-solid fa-dumbbell"></i>
+
+                </div>
+
+                <div>
+
+                    <span class="modal-label">
+
+                        Rutina de entrenamiento
+
+                    </span>
+
+                    <h2 id="modalRoutineName">
+
+                        Hipertrofia Superior
+
+                    </h2>
+
+                </div>
+
+            </div>
+
+
+            <!-- INFORMACIÓN GENERAL -->
+
+            <div class="routine-details">
+
+                <div class="detail-item">
+
+                    <i class="fa-solid fa-user-tie"></i>
+
+                    <div>
+
+                        <span>Profesor</span>
+
+                        <strong id="modalRoutineTeacher">
+
+                            Carlos Gómez
+
+                        </strong>
+
+                    </div>
+
+                </div>
+
+
+                <div class="detail-item">
+
+                    <i class="fa-solid fa-bullseye"></i>
+
+                    <div>
+
+                        <span>Objetivo</span>
+
+                        <strong id="modalRoutineGoal">
+
+                            Hipertrofia
+
+                        </strong>
+
+                    </div>
+
+                </div>
+
+
+                <div class="detail-item">
+
+                    <i class="fa-solid fa-chart-simple"></i>
+
+                    <div>
+
+                        <span>Nivel</span>
+
+                        <strong id="modalRoutineLevel">
+
+                            Intermedio
+
+                        </strong>
+
+                    </div>
+
+                </div>
+
+
+                <div class="detail-item">
+
+                    <i class="fa-regular fa-clock"></i>
+
+                    <div>
+
+                        <span>Duración</span>
+
+                        <strong id="modalRoutineDuration">
+
+                            60 minutos
+
+                        </strong>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- EJERCICIOS -->
+
+            <div class="exercises-section">
+
+                <div class="exercises-title">
+
+                    <div>
+
+                        <h3>
+
+                            Ejercicios
+
+                        </h3>
+
+                        <p>
+
+                            Ejercicios incluidos en esta rutina.
+
+                        </p>
+
+                    </div>
+
+                    <span id="exerciseCount">
+
+                        8 ejercicios
+
+                    </span>
+
+                </div>
+
+
+                <div class="exercise-list">
+
+
+                    <!-- EJERCICIO 1 -->
+
+                    <div class="exercise-item">
+
+                        <div class="exercise-number">
+
+                            01
+
+                        </div>
+
+                        <div class="exercise-data">
+
+                            <h4>
+
+                                Press de banca
+
+                            </h4>
+
+                            <span>
+
+                                Pecho
+
+                            </span>
+
+                        </div>
+
+                        <div class="exercise-values">
+
+                            <strong>
+
+                                4 × 10
+
+                            </strong>
+
+                            <span>
+
+                                80 kg
+
+                            </span>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- EJERCICIO 2 -->
+
+                    <div class="exercise-item">
+
+                        <div class="exercise-number">
+
+                            02
+
+                        </div>
+
+                        <div class="exercise-data">
+
+                            <h4>
+
+                                Remo con barra
+
+                            </h4>
+
+                            <span>
+
+                                Espalda
+
+                            </span>
+
+                        </div>
+
+                        <div class="exercise-values">
+
+                            <strong>
+
+                                4 × 12
+
+                            </strong>
+
+                            <span>
+
+                                60 kg
+
+                            </span>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- EJERCICIO 3 -->
+
+                    <div class="exercise-item">
+
+                        <div class="exercise-number">
+
+                            03
+
+                        </div>
+
+                        <div class="exercise-data">
+
+                            <h4>
+
+                                Press militar
+
+                            </h4>
+
+                            <span>
+
+                                Hombros
+
+                            </span>
+
+                        </div>
+
+                        <div class="exercise-values">
+
+                            <strong>
+
+                                3 × 10
+
+                            </strong>
+
+                            <span>
+
+                                40 kg
+
+                            </span>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- EJERCICIO 4 -->
+
+                    <div class="exercise-item">
+
+                        <div class="exercise-number">
+
+                            04
+
+                        </div>
+
+                        <div class="exercise-data">
+
+                            <h4>
+
+                                Curl con barra
+
+                            </h4>
+
+                            <span>
+
+                                Bíceps
+
+                            </span>
+
+                        </div>
+
+                        <div class="exercise-values">
+
+                            <strong>
+
+                                3 × 12
+
+                            </strong>
+
+                            <span>
+
+                                25 kg
+
+                            </span>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- EJERCICIO 5 -->
+
+                    <div class="exercise-item">
+
+                        <div class="exercise-number">
+
+                            05
+
+                        </div>
+
+                        <div class="exercise-data">
+
+                            <h4>
+
+                                Extensión de tríceps
+
+                            </h4>
+
+                            <span>
+
+                                Tríceps
+
+                            </span>
+
+                        </div>
+
+                        <div class="exercise-values">
+
+                            <strong>
+
+                                3 × 12
+
+                            </strong>
+
+                            <span>
+
+                                30 kg
+
+                            </span>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- ACCIONES -->
+
+            <div class="modal-actions">
+
+                <button class="modal-secondary" id="closeRoutine">
+
+                    Cerrar
+
+                </button>
+
+                <button class="modal-primary" id="editFromView">
+
+                    <i class="fa-solid fa-pen"></i>
+
+                    Editar rutina
+
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- ======================================
+                MODAL ELIMINAR
+    ====================================== -->
+
+    <div class="modal" id="deleteRoutineModal">
+
+        <div class="modal-content delete-modal">
+
+            <div class="warning-icon">
+
+                <i class="fa-solid fa-triangle-exclamation"></i>
+
+            </div>
+
+            <h2>
+
+                ¿Eliminar rutina?
+
+            </h2>
+
+            <p>
+
+                Esta acción eliminará la rutina seleccionada.
+                Los datos no podrán recuperarse.
+
+            </p>
+
+
+            <div class="modal-buttons">
+
+                <button class="cancel" id="cancelDelete">
+
+                    Cancelar
+
+                </button>
+
+                <button class="confirm" id="confirmDelete">
+
+                    <i class="fa-solid fa-trash"></i>
+
+                    Eliminar
+
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- ======================================
+                TOAST / NOTIFICACIÓN
+    ====================================== -->
+
+    <div class="toast" id="toast">
+
+        <i class="fa-solid fa-circle-check"></i>
+
+        <span id="toastMessage">
+
+            Operación realizada correctamente.
+
+        </span>
+
+    </div>
+
+
+    <!-- ======================================
+                BOTÓN FLOTANTE
+    ====================================== -->
+
+    <button class="floating-button"
+            id="floatingRoutine"
+            title="Nueva rutina">
+
+        <i class="fa-solid fa-plus"></i>
+
+    </button>
+
+
+    <!-- ======================================
+                    FOOTER
+    ====================================== -->
+
+    <footer class="footer">
+
+        <p>
+
+            © 2026 GymManager
+
+            <span>•</span>
+
+            Sistema Integral de Gestión para Gimnasios
+
+        </p>
+
+    </footer>
+
+
+</main>
+
+
+<!-- ==========================================
+                    JAVASCRIPT
+========================================== -->
+
+<script src="js/rutinas.js"></script>
+
+</body>
+</html>
+

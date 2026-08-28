@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>GymManager | Socios</title>
+
+    <link rel="stylesheet"
+          href="../frontend/css/socios.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+          rel="stylesheet">
+
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+</head>
+
+<body>
+
+<!-- ===========================
+        SIDEBAR
+=========================== -->
+
+<aside class="sidebar">
+
+    <div class="logo">
+
+        <img src="../frontend/img/gymlogo.png.jpg">
+
+        <h2>GymManager</h2>
+
+    </div>
+
+    <nav>
+
+        <ul>
+
+            <li>
+                <a href="dashboard.html">
+                    <i class="fa-solid fa-house"></i>
+                    Dashboard
+                </a>
+            </li>
+
+            <li class="active">
+                <a href="#">
+                    <i class="fa-solid fa-users"></i>
+                    Socios
+                </a>
+            </li>
+
+            <li>
+                <a href="profesores.html">
+                    <i class="fa-solid fa-user-tie"></i>
+                    Profesores
+                </a>
+            </li>
+
+            <li>
+                <a href="rutinas.html">
+                    <i class="fa-solid fa-dumbbell"></i>
+                    Rutinas
+                </a>
+            </li>
+
+            <li>
+                <a href="pagos.html">
+                    <i class="fa-solid fa-credit-card"></i>
+                    Pagos
+                </a>
+            </li>
+
+            <li>
+                <a href="asistencias.html">
+                    <i class="fa-solid fa-calendar-check"></i>
+                    Asistencias
+                </a>
+            </li>
+
+            <li>
+                <a href="configuracion.html">
+                    <i class="fa-solid fa-gear"></i>
+                    Configuración
+                </a>
+            </li>
+
+        </ul>
+
+    </nav>
+
+</aside>
+
+<!-- ===========================
+        CONTENIDO
+=========================== -->
+
+<main class="main">
+
+<!-- TOPBAR -->
+
+<header class="topbar">
+
+    <div>
+
+        <h1>Gestión de Socios</h1>
+
+        <p>
+            Administre todos los socios del gimnasio.
+        </p>
+
+    </div>
+
+    <button class="nuevo">
+
+        <i class="fa-solid fa-plus"></i>
+
+        Nuevo Socio
+
+    </button>
+
+</header>
+
+<!-- BUSCADOR -->
+
+<section class="search-section">
+
+    <div class="search-box">
+
+        <i class="fa-solid fa-magnifying-glass"></i>
+
+        <input
+            type="text"
+            placeholder="Buscar por nombre o DNI...">
+
+    </div>
+
+    <div class="filters">
+
+        <select>
+
+            <option>Todos los planes</option>
+            <option>Básico</option>
+            <option>Premium</option>
+            <option>VIP</option>
+
+        </select>
+
+        <select>
+
+            <option>Estado</option>
+            <option>Activo</option>
+            <option>Inactivo</option>
+
+        </select>
+
+    </div>
+
+</section>
+
+<!-- RESUMEN -->
+
+<section class="resume">
+
+    <div class="resume-card">
+
+        <h2>356</h2>
+
+        <span>Socios Activos</span>
+
+    </div>
+
+    <div class="resume-card">
+
+        <h2>18</h2>
+
+        <span>Cuotas Vencidas</span>
+
+    </div>
+
+    <div class="resume-card">
+
+        <h2>22</h2>
+
+        <span>Nuevos este mes</span>
+
+    </div>
+
+    <div class="resume-card">
+
+        <h2>94%</h2>
+
+        <span>Asistencia</span>
+
+    </div>
+
+</section>
+
+<!-- TARJETAS -->
+
+<section class="members">
+
+    <article class="member-card">
+
+        <img src="../img/user.png">
+
+        <h3>Juan Pérez</h3>
+
+        <p>
+            <strong>DNI:</strong> 40123456
+        </p>
+
+        <p>
+            <strong>Plan:</strong> Premium
+        </p>
+
+        <p>
+            <strong>Vence:</strong> 20/08/2026
+        </p>
+
+        <span class="status active">
+            Activo
+        </span>
+
+        <div class="buttons">
+
+            <button class="view">
+
+                <i class="fa-solid fa-eye"></i>
+
+            </button>
+
+            <button class="edit">
+
+                <i class="fa-solid fa-pen"></i>
+
+            </button>
+
+            <button class="delete">
+
+                <i class="fa-solid fa-trash"></i>
+
+            </button>
+
+        </div>
+
+    </article>

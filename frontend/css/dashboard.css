@@ -1,0 +1,1351 @@
+/*==================================================
+    RESET GENERAL
+==================================================*/
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+
+    background:#f4f7fb;
+    color:#2d3436;
+
+}
+
+/*==================================================
+    VARIABLES
+==================================================*/
+
+:root{
+
+    --verde:#2ecc71;
+    --verde-hover:#27ae60;
+    --azul:#3498db;
+    --gris:#f4f7fb;
+    --gris2:#e8edf3;
+    --blanco:#ffffff;
+    --oscuro:#1f2937;
+    --texto:#4b5563;
+    --sombra:0 12px 30px rgba(0,0,0,.08);
+
+}
+
+/*==================================================
+    CONTENEDOR PRINCIPAL
+==================================================*/
+
+.main{
+
+    margin-left:270px;
+
+    padding:35px;
+
+    min-height:100vh;
+
+    transition:.3s;
+
+}
+
+/*==================================================
+    SIDEBAR
+==================================================*/
+
+.sidebar{
+
+    position:fixed;
+
+    top:0;
+    left:0;
+
+    width:270px;
+    height:100vh;
+
+    background:#111827;
+
+    color:white;
+
+    display:flex;
+
+    flex-direction:column;
+
+    justify-content:flex-start;
+
+    box-shadow:5px 0 20px rgba(0,0,0,.15);
+
+    z-index:999;
+
+}
+
+/*==================================================
+    LOGO
+==================================================*/
+
+.logo{
+
+    text-align:center;
+
+    padding:35px 20px;
+
+    border-bottom:1px solid rgba(255,255,255,.08);
+
+}
+
+.logo img{
+
+    width:85px;
+
+    margin-bottom:15px;
+
+}
+
+.logo h2{
+
+    font-size:24px;
+
+    font-weight:700;
+
+    color:white;
+
+}
+
+/*==================================================
+    MENÚ
+==================================================*/
+
+.sidebar nav{
+
+    flex:1;
+
+    margin-top:20px;
+
+}
+
+.sidebar ul{
+
+    list-style:none;
+
+}
+
+.sidebar li{
+
+    margin:6px 15px;
+
+}
+
+.sidebar li a{
+
+    text-decoration:none;
+
+    color:#d1d5db;
+
+    display:flex;
+
+    align-items:center;
+
+    gap:15px;
+
+    padding:15px 20px;
+
+    border-radius:12px;
+
+    transition:.3s;
+
+    font-size:15px;
+
+}
+
+.sidebar li a:hover{
+
+    background:rgba(46,204,113,.15);
+
+    color:white;
+
+    transform:translateX(6px);
+
+}
+
+.sidebar li.active a{
+
+    background:var(--verde);
+
+    color:white;
+
+    box-shadow:0 10px 20px rgba(46,204,113,.35);
+
+}
+
+.sidebar li i{
+
+    width:20px;
+
+    text-align:center;
+
+    font-size:17px;
+
+}
+
+/*==================================================
+    TOPBAR
+==================================================*/
+
+.topbar{
+
+    background:white;
+
+    border-radius:18px;
+
+    padding:18px 25px;
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    box-shadow:var(--sombra);
+
+    margin-bottom:35px;
+
+}
+
+/*==================================================
+    BUSCADOR
+==================================================*/
+
+.search{
+
+    width:380px;
+
+    background:#f4f7fb;
+
+    border-radius:12px;
+
+    display:flex;
+
+    align-items:center;
+
+    padding:0 18px;
+
+}
+
+.search i{
+
+    color:#888;
+
+}
+
+.search input{
+
+    width:100%;
+
+    border:none;
+
+    outline:none;
+
+    background:transparent;
+
+    padding:14px;
+
+    font-size:15px;
+
+}
+
+/*==================================================
+    LADO DERECHO
+==================================================*/
+
+.topbar-right{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:20px;
+
+}
+
+/*==================================================
+    NOTIFICACIONES
+==================================================*/
+
+.notification{
+
+    width:45px;
+
+    height:45px;
+
+    border:none;
+
+    border-radius:50%;
+
+    background:#f4f7fb;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+.notification i{
+
+    font-size:18px;
+
+    color:#555;
+
+}
+
+.notification:hover{
+
+    background:var(--verde);
+
+    color:white;
+
+    transform:scale(1.08);
+
+}
+
+.notification:hover i{
+
+    color:white;
+
+}
+
+/*==================================================
+    USUARIO
+==================================================*/
+
+.user{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:15px;
+
+}
+
+.user img{
+
+    width:52px;
+
+    height:52px;
+
+    border-radius:50%;
+
+    object-fit:cover;
+
+    border:3px solid var(--verde);
+
+}
+
+.user h4{
+
+    font-size:16px;
+
+    margin-bottom:2px;
+
+}
+
+.user span{
+
+    color:#777;
+
+    font-size:13px;
+
+}
+
+/*==================================================
+    BOTÓN LOGOUT
+==================================================*/
+
+#logout{
+
+    width:45px;
+
+    height:45px;
+
+    border:none;
+
+    border-radius:50%;
+
+    background:#ffecec;
+
+    color:#e74c3c;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+#logout:hover{
+
+    background:#e74c3c;
+
+    color:white;
+
+    transform:rotate(-10deg);
+
+}
+
+/*==================================================
+    BIENVENIDA
+==================================================*/
+
+.welcome{
+
+    margin-bottom:30px;
+
+}
+
+.welcome h1{
+
+    font-size:34px;
+
+    color:#1f2937;
+
+    margin-bottom:8px;
+
+}
+
+.welcome p{
+
+    color:#6b7280;
+
+    font-size:16px;
+
+}
+
+/*==================================================
+    ANIMACIÓN
+==================================================*/
+
+@keyframes fadeUp{
+
+    from{
+
+        opacity:0;
+
+        transform:translateY(25px);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:translateY(0);
+
+    }
+
+}
+
+.sidebar,
+.topbar,
+.welcome{
+
+    animation:fadeUp .6s ease;
+
+}
+
+/*==================================================
+    TARJETAS DE ESTADÍSTICAS
+==================================================*/
+
+.cards{
+
+    display:grid;
+
+    grid-template-columns:repeat(auto-fit,minmax(240px,1fr));
+
+    gap:25px;
+
+    margin-bottom:35px;
+
+    animation:fadeUp .8s ease;
+
+}
+
+.card{
+
+    background:var(--blanco);
+
+    border-radius:18px;
+
+    padding:28px;
+
+    box-shadow:var(--sombra);
+
+    transition:.35s;
+
+    position:relative;
+
+    overflow:hidden;
+
+    cursor:pointer;
+
+}
+
+.card::before{
+
+    content:"";
+
+    position:absolute;
+
+    top:0;
+    left:0;
+
+    width:100%;
+
+    height:6px;
+
+    background:linear-gradient(
+        90deg,
+        var(--verde),
+        var(--azul)
+    );
+
+}
+
+.card:hover{
+
+    transform:translateY(-10px);
+
+    box-shadow:0 20px 40px rgba(0,0,0,.15);
+
+}
+
+.card i{
+
+    width:65px;
+
+    height:65px;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    border-radius:50%;
+
+    background:rgba(46,204,113,.12);
+
+    color:var(--verde);
+
+    font-size:28px;
+
+    margin-bottom:22px;
+
+    transition:.3s;
+
+}
+
+.card:hover i{
+
+    transform:rotate(10deg) scale(1.1);
+
+    background:var(--verde);
+
+    color:white;
+
+}
+
+.card h2{
+
+    font-size:34px;
+
+    color:var(--oscuro);
+
+    margin-bottom:8px;
+
+}
+
+.card p{
+
+    color:#7f8c8d;
+
+    font-size:15px;
+
+}
+
+/*==================================================
+    COLORES DIFERENTES POR TARJETA
+==================================================*/
+
+.cards .card:nth-child(2) i{
+
+    background:rgba(52,152,219,.12);
+
+    color:var(--azul);
+
+}
+
+.cards .card:nth-child(2):hover i{
+
+    background:var(--azul);
+
+    color:white;
+
+}
+
+.cards .card:nth-child(3) i{
+
+    background:rgba(241,196,15,.18);
+
+    color:#f39c12;
+
+}
+
+.cards .card:nth-child(3):hover i{
+
+    background:#f39c12;
+
+    color:white;
+
+}
+
+.cards .card:nth-child(4) i{
+
+    background:rgba(231,76,60,.12);
+
+    color:#e74c3c;
+
+}
+
+.cards .card:nth-child(4):hover i{
+
+    background:#e74c3c;
+
+    color:white;
+
+}
+
+/*==================================================
+    SECCIÓN DE GRÁFICOS
+==================================================*/
+
+.charts{
+
+    display:grid;
+
+    grid-template-columns:repeat(auto-fit,minmax(420px,1fr));
+
+    gap:30px;
+
+    margin-bottom:40px;
+
+    animation:fadeUp 1s ease;
+
+}
+
+.chart{
+
+    background:white;
+
+    border-radius:18px;
+
+    padding:25px;
+
+    box-shadow:var(--sombra);
+
+    transition:.35s;
+
+}
+
+.chart:hover{
+
+    transform:translateY(-5px);
+
+}
+
+.chart h3{
+
+    margin-bottom:25px;
+
+    color:var(--oscuro);
+
+    font-size:20px;
+
+    font-weight:600;
+
+}
+
+.chart canvas{
+
+    width:100% !important;
+
+    height:320px !important;
+
+}
+
+/*==================================================
+    TÍTULO CON LÍNEA DECORATIVA
+==================================================*/
+
+.chart h3::after{
+
+    content:"";
+
+    display:block;
+
+    width:70px;
+
+    height:4px;
+
+    margin-top:8px;
+
+    border-radius:20px;
+
+    background:linear-gradient(
+        90deg,
+        var(--verde),
+        var(--azul)
+    );
+
+}
+
+/*==================================================
+    EFECTO GLASS SUAVE
+==================================================*/
+
+.chart{
+
+    backdrop-filter:blur(5px);
+
+}
+
+/*==================================================
+    ANIMACIONES AL PASAR EL MOUSE
+==================================================*/
+
+.chart:hover{
+
+    box-shadow:
+
+    0 20px 45px rgba(0,0,0,.12);
+
+}
+
+/*==================================================
+    EFECTO EN LAS TARJETAS
+==================================================*/
+
+.card::after{
+
+    content:"";
+
+    position:absolute;
+
+    width:180px;
+
+    height:180px;
+
+    background:rgba(46,204,113,.05);
+
+    border-radius:50%;
+
+    top:-80px;
+
+    right:-80px;
+
+    transition:.4s;
+
+}
+
+.card:hover::after{
+
+    transform:scale(1.2);
+
+}
+
+/*==================================================
+    ANIMACIÓN ESCALONADA
+==================================================*/
+
+.cards .card:nth-child(1){
+
+    animation:fadeUp .5s ease;
+
+}
+
+.cards .card:nth-child(2){
+
+    animation:fadeUp .7s ease;
+
+}
+
+.cards .card:nth-child(3){
+
+    animation:fadeUp .9s ease;
+
+}
+
+.cards .card:nth-child(4){
+
+    animation:fadeUp 1.1s ease;
+
+}
+
+/*==================================================
+    SOMBRA INTERNA MUY SUAVE
+==================================================*/
+
+.card{
+
+    border:1px solid rgba(0,0,0,.03);
+
+}
+
+/*==================================================
+    RESPONSIVE DE TARJETAS
+==================================================*/
+
+@media(max-width:1100px){
+
+    .charts{
+
+        grid-template-columns:1fr;
+
+    }
+
+}
+
+@media(max-width:700px){
+
+    .cards{
+
+        grid-template-columns:1fr;
+
+    }
+
+    .chart canvas{
+
+        height:260px !important;
+
+    }
+
+}
+
+/*==================================================
+    TABLA
+==================================================*/
+
+.table-container{
+
+    background:var(--blanco);
+
+    border-radius:18px;
+
+    padding:30px;
+
+    box-shadow:var(--sombra);
+
+    animation:fadeUp 1.2s ease;
+
+    overflow-x:auto;
+
+}
+
+.table-container h2{
+
+    color:var(--oscuro);
+
+    margin-bottom:25px;
+
+    font-size:24px;
+
+}
+
+.table-container table{
+
+    width:100%;
+
+    border-collapse:collapse;
+
+}
+
+.table-container thead{
+
+    background:var(--verde);
+
+    color:white;
+
+}
+
+.table-container thead th{
+
+    padding:18px;
+
+    text-align:left;
+
+    font-size:15px;
+
+    font-weight:600;
+
+}
+
+.table-container tbody td{
+
+    padding:18px;
+
+    border-bottom:1px solid #ececec;
+
+    color:#555;
+
+    transition:.3s;
+
+}
+
+.table-container tbody tr{
+
+    transition:.3s;
+
+}
+
+.table-container tbody tr:hover{
+
+    background:#f8fafc;
+
+    transform:scale(1.01);
+
+}
+
+/*==================================================
+    ESTADOS
+==================================================*/
+
+.estado{
+
+    display:inline-block;
+
+    padding:7px 14px;
+
+    border-radius:20px;
+
+    font-size:13px;
+
+    font-weight:600;
+
+    color:white;
+
+}
+
+.estado.activo{
+
+    background:#2ecc71;
+
+}
+
+.estado.pendiente{
+
+    background:#f39c12;
+
+}
+
+.estado.cancelado{
+
+    background:#e74c3c;
+
+}
+
+/*==================================================
+    FOOTER
+==================================================*/
+
+.footer{
+
+    margin-top:35px;
+
+    padding:20px;
+
+    text-align:center;
+
+    color:#777;
+
+    font-size:14px;
+
+}
+
+/*==================================================
+    SCROLLBAR
+==================================================*/
+
+::-webkit-scrollbar{
+
+    width:10px;
+
+}
+
+::-webkit-scrollbar-track{
+
+    background:#ececec;
+
+}
+
+::-webkit-scrollbar-thumb{
+
+    background:var(--verde);
+
+    border-radius:10px;
+
+}
+
+::-webkit-scrollbar-thumb:hover{
+
+    background:var(--verde-hover);
+
+}
+
+/*==================================================
+    BOTÓN VOLVER ARRIBA
+==================================================*/
+
+#topButton{
+
+    position:fixed;
+
+    right:30px;
+
+    bottom:30px;
+
+    width:55px;
+
+    height:55px;
+
+    border:none;
+
+    border-radius:50%;
+
+    background:var(--verde);
+
+    color:white;
+
+    cursor:pointer;
+
+    box-shadow:0 10px 25px rgba(46,204,113,.35);
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    font-size:20px;
+
+    transition:.3s;
+
+    z-index:1000;
+
+}
+
+#topButton:hover{
+
+    transform:translateY(-6px);
+
+    background:var(--verde-hover);
+
+}
+
+/*==================================================
+    RESPONSIVE
+==================================================*/
+
+@media(max-width:992px){
+
+    .main{
+
+        margin-left:0;
+
+        padding:20px;
+
+    }
+
+    .sidebar{
+
+        position:relative;
+
+        width:100%;
+
+        height:auto;
+
+    }
+
+    .topbar{
+
+        flex-direction:column;
+
+        gap:20px;
+
+    }
+
+    .search{
+
+        width:100%;
+
+    }
+
+    .topbar-right{
+
+        width:100%;
+
+        justify-content:space-between;
+
+    }
+
+}
+
+@media(max-width:768px){
+
+    .user h4{
+
+        font-size:14px;
+
+    }
+
+    .user span{
+
+        font-size:12px;
+
+    }
+
+    .table-container{
+
+        padding:20px;
+
+    }
+
+    .table-container table{
+
+        min-width:700px;
+
+    }
+
+    .welcome h1{
+
+        font-size:28px;
+
+    }
+
+    .welcome p{
+
+        font-size:14px;
+
+    }
+
+}
+
+@media(max-width:576px){
+
+    .cards{
+
+        gap:18px;
+
+    }
+
+    .card{
+
+        padding:22px;
+
+    }
+
+    .card h2{
+
+        font-size:28px;
+
+    }
+
+    .chart{
+
+        padding:18px;
+
+    }
+
+    .chart h3{
+
+        font-size:18px;
+
+    }
+
+    .notification{
+
+        width:40px;
+
+        height:40px;
+
+    }
+
+    #logout{
+
+        width:40px;
+
+        height:40px;
+
+    }
+
+}
+
+/*==================================================
+    ANIMACIONES EXTRA
+==================================================*/
+
+@keyframes pulse{
+
+    0%{
+
+        transform:scale(1);
+
+    }
+
+    50%{
+
+        transform:scale(1.05);
+
+    }
+
+    100%{
+
+        transform:scale(1);
+
+    }
+
+}
+
+.card:hover i{
+
+    animation:pulse .6s ease;
+
+}
+
+@keyframes slideRight{
+
+    from{
+
+        opacity:0;
+
+        transform:translateX(-40px);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:translateX(0);
+
+    }
+
+}
+
+.sidebar{
+
+    animation:slideRight .6s ease;
+
+}
+
+@keyframes zoomIn{
+
+    from{
+
+        opacity:0;
+
+        transform:scale(.95);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:scale(1);
+
+    }
+
+}
+
+.card,
+.chart,
+.table-container{
+
+    animation:zoomIn .6s ease;
+
+}
+
+/*==================================================
+    TRANSICIONES GENERALES
+==================================================*/
+
+button,
+.card,
+.chart,
+.sidebar li a,
+.notification,
+#logout{
+
+    transition:all .3s ease;
+
+}
+
+.sidebar-bottom {
+
+    padding: 20px;
+
+    border-top: 1px solid rgba(255, 255, 255, 0.08);
+
+}
+
+.logout {
+
+    width: 100%;
+
+    border: none;
+
+    background: transparent;
+
+    color: #d1d5db;
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 15px;
+
+    padding: 15px 20px;
+
+    border-radius: 12px;
+
+    cursor: pointer;
+
+    font-size: 15px;
+
+    transition: 0.3s ease;
+
+}
+.logout i {
+
+    width: 22px;
+
+    text-align: center;
+
+    font-size: 17px;
+
+}
+
+
+.logout:hover {
+
+    background: rgba(231, 76, 60, 0.15);
+
+    color: #e74c3c;
+
+    transform: translateX(5px);
+
+}

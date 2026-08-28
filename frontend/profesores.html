@@ -1,0 +1,825 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>GymManager | Profesores</title>
+
+    <link rel="stylesheet"
+          href="../frontend/css/profesores.css">
+
+    <link rel="preconnect"
+          href="https://fonts.googleapis.com">
+
+    <link rel="preconnect"
+          href="https://fonts.gstatic.com"
+          crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+          rel="stylesheet">
+
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+</head>
+
+<body>
+
+<!-- ===================================
+            SIDEBAR
+=================================== -->
+
+<aside class="sidebar">
+
+    <div class="logo">
+
+        <img src="img/gymlogo.png.jpg"
+             alt="Logo">
+
+        <h2>GymManager</h2>
+
+    </div>
+
+    <nav>
+
+        <ul>
+
+            <li>
+
+                <a href="dashboard.html">
+
+                    <i class="fa-solid fa-house"></i>
+
+                    Dashboard
+
+                </a>
+
+            </li>
+
+            <li>
+
+                <a href="socios.html">
+
+                    <i class="fa-solid fa-users"></i>
+
+                    Socios
+
+                </a>
+
+            </li>
+
+            <li class="active">
+
+                <a href="#">
+
+                    <i class="fa-solid fa-user-tie"></i>
+
+                    Profesores
+
+                </a>
+
+            </li>
+
+            <li>
+
+                <a href="rutinas.html">
+
+                    <i class="fa-solid fa-dumbbell"></i>
+
+                    Rutinas
+
+                </a>
+
+            </li>
+
+            <li>
+
+                <a href="pagos.html">
+
+                    <i class="fa-solid fa-credit-card"></i>
+
+                    Pagos
+
+                </a>
+
+            </li>
+
+            <li>
+
+                <a href="asistencias.html">
+
+                    <i class="fa-solid fa-calendar-check"></i>
+
+                    Asistencias
+
+                </a>
+
+            </li>
+
+            <li>
+
+                <a href="configuracion.html">
+
+                    <i class="fa-solid fa-gear"></i>
+
+                    Configuración
+
+                </a>
+
+            </li>
+
+        </ul>
+
+    </nav>
+
+</aside>
+
+<!-- ===================================
+            CONTENIDO
+=================================== -->
+
+<main class="main">
+
+<!-- ===================================
+            TOPBAR
+=================================== -->
+
+<header class="topbar">
+
+    <div>
+
+        <h1>
+
+            Gestión de Profesores
+
+        </h1>
+
+        <p>
+
+            Administre el personal del gimnasio
+
+        </p>
+
+    </div>
+
+    <button class="nuevo">
+
+        <i class="fa-solid fa-user-plus"></i>
+
+        Nuevo Profesor
+
+    </button>
+
+</header>
+
+<!-- ===================================
+            BUSCADOR
+=================================== -->
+
+<section class="search-section">
+
+    <div class="search-box">
+
+        <i class="fa-solid fa-magnifying-glass"></i>
+
+        <input
+            type="text"
+            placeholder="Buscar profesor por nombre, DNI o especialidad...">
+
+    </div>
+
+    <div class="filters">
+
+        <select>
+
+            <option>Todas las especialidades</option>
+
+            <option>Musculación</option>
+
+            <option>CrossFit</option>
+
+            <option>Funcional</option>
+
+            <option>Spinning</option>
+
+            <option>Yoga</option>
+
+            <option>Pilates</option>
+
+        </select>
+
+        <select>
+
+            <option>Todos</option>
+
+            <option>Activo</option>
+
+            <option>Licencia</option>
+
+            <option>Inactivo</option>
+
+        </select>
+
+    </div>
+
+</section>
+
+<!-- ===================================
+            RESUMEN
+=================================== -->
+
+<section class="resume">
+
+    <div class="resume-card">
+
+        <i class="fa-solid fa-user-tie"></i>
+
+        <h2>18</h2>
+
+        <span>Profesores Activos</span>
+
+    </div>
+
+    <div class="resume-card">
+
+        <i class="fa-solid fa-dumbbell"></i>
+
+        <h2>43</h2>
+
+        <span>Clases Semanales</span>
+
+    </div>
+
+    <div class="resume-card">
+
+        <i class="fa-solid fa-users"></i>
+
+        <h2>362</h2>
+
+        <span>Alumnos Asignados</span>
+
+    </div>
+
+    <div class="resume-card">
+
+        <i class="fa-solid fa-star"></i>
+
+        <h2>4.9</h2>
+
+        <span>Calificación Promedio</span>
+
+    </div>
+
+</section>
+
+<!-- ===================================
+        TARJETAS DE PROFESORES
+=================================== -->
+
+<section class="teachers">
+
+    <!-- PROFESOR 1 -->
+
+    <article class="teacher-card">
+
+        <img src="img/TotoInstructor.jpeg"
+             alt="Profesor">
+
+        <h3>
+
+            Tomás Gómez Asat
+
+        </h3>
+
+        <p class="speciality">
+
+            Entrenador de Musculación
+
+        </p>
+
+        <div class="rating">
+
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star-half-stroke"></i>
+
+        </div>
+
+        <p>
+
+            <strong>Experiencia:</strong>
+
+            10 años
+
+        </p>
+
+        <p>
+
+            <strong>Horario:</strong>
+
+            08:00 - 20:00
+
+        </p>
+
+        <p>
+
+            <strong>Alumnos:</strong>
+
+            15
+
+        </p>
+
+        <span class="status active">
+
+            Activo
+
+        </span>
+
+        <div class="buttons">
+
+            <button class="view">
+
+                <i class="fa-solid fa-eye"></i>
+
+            </button>
+
+            <button class="edit">
+
+                <i class="fa-solid fa-pen"></i>
+
+            </button>
+
+            <button class="delete">
+
+                <i class="fa-solid fa-trash"></i>
+
+            </button>
+
+        </div>
+
+    </article>
+
+        <!-- ===================================
+            PROFESOR 2
+    =================================== -->
+
+    <article class="teacher-card">
+
+        <img src="img/TotoInstructor.jpeg"
+             alt="Profesor">
+
+        <h3>
+
+            Tomás Gómez Asat
+
+        </h3>
+
+        <p class="speciality">
+
+            Entrenador Funcional
+
+        </p>
+
+        <div class="rating">
+
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+
+        </div>
+
+        <p>
+
+            <strong>Experiencia:</strong>
+
+            2 años
+
+        </p>
+
+        <p>
+
+            <strong>Horario:</strong>
+
+            19:00 - 20:00
+
+        </p>
+
+        <p>
+
+            <strong>Alumnos:</strong>
+
+            14
+
+        </p>
+
+        <span class="status active">
+
+            Activo
+
+        </span>
+
+        <div class="buttons">
+
+            <button class="view">
+
+                <i class="fa-solid fa-eye"></i>
+
+            </button>
+
+            <button class="edit">
+
+                <i class="fa-solid fa-pen"></i>
+
+            </button>
+
+            <button class="delete">
+
+                <i class="fa-solid fa-trash"></i>
+
+            </button>
+
+        </div>
+
+    </article>
+
+    <!-- ===================================
+            PROFESOR 3
+    =================================== -->
+
+    <article class="teacher-card">
+
+        <img src="img/MariaFernandez.jpeg"
+             alt="Profesor">
+
+        <h3>
+
+            María Fernandez
+
+        </h3>
+
+        <p class="speciality">
+
+            Instructor de CrossFit
+
+        </p>
+
+        <div class="rating">
+
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star-half-stroke"></i>
+            <i class="fa-regular fa-star"></i>
+
+        </div>
+
+        <p>
+
+            <strong>Experiencia:</strong>
+
+            4 años
+
+        </p>
+
+        <p>
+
+            <strong>Horario:</strong>
+
+            16:00 - 22:00
+
+        </p>
+
+        <p>
+
+            <strong>Alumnos:</strong>
+
+            26
+
+        </p>
+
+        <span class="status active">
+
+            Activo
+
+        </span>
+
+        <div class="buttons">
+
+            <button class="view">
+
+                <i class="fa-solid fa-eye"></i>
+
+            </button>
+
+            <button class="edit">
+
+                <i class="fa-solid fa-pen"></i>
+
+            </button>
+
+            <button class="delete">
+
+                <i class="fa-solid fa-trash"></i>
+
+            </button>
+
+        </div>
+
+    </article>
+
+    <!-- ===================================
+            PROFESOR 4
+    =================================== -->
+
+    <article class="teacher-card">
+
+        <img src="img/SofiaRamirez.png"
+             alt="Profesor">
+
+        <h3>
+
+            Sofía Ramírez
+
+        </h3>
+
+        <p class="speciality">
+
+            Profesora de Yoga y Pilates
+
+        </p>
+
+        <div class="rating">
+
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+
+        </div>
+
+        <p>
+
+            <strong>Experiencia:</strong>
+
+            10 años
+
+        </p>
+
+        <p>
+
+            <strong>Horario:</strong>
+
+            08:00 - 18:00
+
+        </p>
+
+        <p>
+
+            <strong>Alumnos:</strong>
+
+            55
+
+        </p>
+
+        <span class="status vacation">
+
+            Licencia
+
+        </span>
+
+        <div class="buttons">
+
+            <button class="view">
+
+                <i class="fa-solid fa-eye"></i>
+
+            </button>
+
+            <button class="edit">
+
+                <i class="fa-solid fa-pen"></i>
+
+            </button>
+
+            <button class="delete">
+
+                <i class="fa-solid fa-trash"></i>
+
+            </button>
+
+        </div>
+
+    </article>
+
+</section>
+
+<!-- ===================================
+            PAGINACIÓN
+=================================== -->
+
+<section class="pagination">
+
+    <button>
+
+        <i class="fa-solid fa-angle-left"></i>
+
+    </button>
+
+    <button class="active">
+
+        1
+
+    </button>
+
+    <button>
+
+        2
+
+    </button>
+
+    <button>
+
+        3
+
+    </button>
+
+    <button>
+
+        <i class="fa-solid fa-angle-right"></i>
+
+    </button>
+
+</section>
+
+<!-- ===================================
+        BOTÓN FLOTANTE
+=================================== -->
+
+<button class="floating-button">
+
+    <i class="fa-solid fa-user-plus"></i>
+
+</button>
+
+<!-- ===================================
+        MODAL ELIMINAR
+=================================== -->
+
+<div class="modal" id="deleteModal">
+
+    <div class="modal-content">
+
+        <i class="fa-solid fa-circle-exclamation warning-icon"></i>
+
+        <h2>
+
+            ¿Eliminar Profesor?
+
+        </h2>
+
+        <p>
+
+            Esta acción eliminará permanentemente al profesor del sistema.
+
+        </p>
+
+        <div class="modal-buttons">
+
+            <button class="cancel">
+
+                Cancelar
+
+            </button>
+
+            <button class="confirm">
+
+                Eliminar
+
+            </button>
+
+        </div>
+
+    </div>
+
+</div>
+
+<!-- ===================================
+        MODAL VISTA RÁPIDA
+=================================== -->
+
+<div class="modal" id="viewModal">
+
+    <div class="modal-content profile-modal">
+
+        <img src="../img/profesores/profesor1.jpg"
+             alt="Profesor">
+
+        <h2>
+
+            Carlos Gómez
+
+        </h2>
+
+        <p>
+
+            Entrenador de Musculación
+
+        </p>
+
+        <hr>
+
+        <p>
+
+            <strong>DNI:</strong> 32.456.789
+
+        </p>
+
+        <p>
+
+            <strong>Edad:</strong> 36 años
+
+        </p>
+
+        <p>
+
+            <strong>Correo:</strong> carlos@gymmanager.com
+
+        </p>
+
+        <p>
+
+            <strong>Teléfono:</strong> 381-5551234
+
+        </p>
+
+        <p>
+
+            <strong>Experiencia:</strong> 8 años
+
+        </p>
+
+        <p>
+
+            <strong>Especialidades:</strong>
+
+            Musculación · Fuerza · Hipertrofia
+
+        </p>
+
+        <p>
+
+            <strong>Clases semanales:</strong>
+
+            18
+
+        </p>
+
+        <p>
+
+            <strong>Alumnos:</strong>
+
+            38
+
+        </p>
+
+        <button class="close-profile">
+
+            Cerrar
+
+        </button>
+
+    </div>
+
+</div>
+
+<!-- ===================================
+        FOOTER
+=================================== -->
+
+<footer class="footer">
+
+    <p>
+
+        © 2026 GymManager | Todos los derechos reservados.
+
+    </p>
+
+</footer>
+
+</main>
+
+<script src="../frontend/js/profesores.js"></script>
+
+</body>
+
+</html>
